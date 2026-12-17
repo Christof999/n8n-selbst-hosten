@@ -1,6 +1,20 @@
 # n8n selbst hosten – Docker Compose mit PostgreSQL und automatischem HTTPS
 
-Eine schlanke, produktionstaugliche Grundkonfiguration, um [n8n](https://n8n.io) auf dem eigenen Server zu betreiben – ohne monatliche Cloud-Gebühren und mit Ihren Daten in Ihrer Hand (z. B. Hetzner, Netcup, IONOS, Strato).
+Mit Docker Compose betreiben Sie [n8n](https://n8n.io) auf Ihrem Linux-Server. Caddy richtet HTTPS für Ihre Domain ein.
+
+![Docker Compose mit Caddy und PostgreSQL auf GitHub](vorschau.png)
+
+## Wie viel Einrichtungszeit spare ich?
+
+| Aufgabe | Freies Repository | [Kaufpaket für 19 €](https://vorlagen.soergel-design.de/n8n-selbst-hosten/) |
+| --- | --- | --- |
+| Frischer Server | Docker und Firewall selbst einrichten, Schlüssel erzeugen | Das Installationsskript übernimmt diese Schritte. |
+| Betrieb | Backups, Wiederherstellung und Updates selbst skripten | Skripte für alle drei Aufgaben liegen bei. |
+| Zeitbeispiel | 60 Minuten für die Einrichtung auf einem vorbereiteten Server angenommen | Rund 20 Minuten laut Anleitung. In diesem Beispiel sparen Sie 40 Minuten. |
+
+Die Zeiten sind Rechenbeispiele ohne Vergleichsmessung. Server bestellen, DNS einrichten und die Wiederherstellung testen kommt je nach Umgebung hinzu.
+
+## Enthaltene Dienste
 
 - **n8n** (aktuelle Version, Task Runner aktiv, Telemetrie aus)
 - **PostgreSQL 17** statt SQLite – stabil auch bei vielen Ausführungen
